@@ -109,6 +109,10 @@ _test.describe('duration-to-string', () => {
         })).to.equal('0.987 seconds');
 
         _chai.expect(_durationToString({
+            duration: 1000 * (1 + Math.sqrt(5)) / 2
+        })).to.equal('1.618 seconds');
+
+        _chai.expect(_durationToString({
             duration: 17711
         })).to.equal('17.711 seconds');
 
@@ -153,6 +157,10 @@ _test.describe('duration-to-string', () => {
         _chai.expect(_durationToString({
             duration: '987'
         })).to.equal('0.987 seconds');
+
+        _chai.expect(_durationToString({
+            duration: `${1000 * (1 + Math.sqrt(5)) / 2}`
+        })).to.equal('1.618 seconds');
 
         _chai.expect(_durationToString({
             duration: '17711'

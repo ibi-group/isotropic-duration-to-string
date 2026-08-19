@@ -28,7 +28,10 @@
     "license": "BSD-3-Clause",
     "main": "lib/duration-to-string.js",
     "name": "isotropic-duration-to-string",
-    "repository": "github:ibi-group/isotropic-duration-to-string",
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/ibi-group/isotropic-duration-to-string.git"
+    },
     "scripts": {
         "lint": "eslint eslint.config.js lib test",
         "posttest": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json check-coverage",

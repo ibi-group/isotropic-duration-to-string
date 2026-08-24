@@ -2,11 +2,11 @@
     "author": "Steven Olmsted <steven.olmsted@ibigroup.com>",
     "bugs": "https://github.com/ibi-group/isotropic-duration-to-string/issues",
     "dependencies": {
-        "isotropic-error": "~0.14.0"
+        "isotropic-error": "~0.14.1"
     },
     "description": "Format a duration or the time between two moments as human-readable text",
     "devDependencies": {
-        "isotropic-dev-dependencies": "~0.4.0"
+        "isotropic-dev-dependencies": "~0.5.0"
     },
     "engines": {
         "node": "^26.7.0",
@@ -41,5 +41,5 @@
         "test": "c8 -c ./node_modules/isotropic-dev-dependencies/config/c8.json node --test"
     },
     "type": "module",
-    "version": "0.4.1"
+    "version": "0.4.2"
 }

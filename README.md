@@ -1,9 +1,9 @@
 # isotropic-duration-to-string
 
-[npm version](https://www.npmjs.com/package/isotropic-duration-to-string)
-[License](https://github.com/ibi-group/isotropic-duration-to-string/blob/main/LICENSE)
-
-
+[![npm version](https://img.shields.io/npm/v/isotropic-duration-to-string.svg)](https://www.npmjs.com/package/isotropic-duration-to-string)
+[![License](https://img.shields.io/npm/l/isotropic-duration-to-string.svg)](https://github.com/ibi-group/isotropic-duration-to-string/blob/main/LICENSE.md)
+![](https://img.shields.io/badge/tests-passing-brightgreen.svg)
+![](https://img.shields.io/badge/coverage-100%25-brightgreen.svg)
 
 A utility that converts time durations into human-readable string representations with intelligent unit handling.
 
@@ -225,8 +225,8 @@ _durationToString({
 // daylight saving transition: a calendar day containing the US
 // spring-forward transition is 23 elapsed hours.
 _durationToString({
-    beginTime: Temporal.ZonedDateTime.from('2025-03-08T00:00:00-05:00[America/New_York]'),
-    endTime: Temporal.ZonedDateTime.from('2025-03-09T00:00:00-04:00[America/New_York]')
+    beginTime: Temporal.ZonedDateTime.from('2025-03-09T00:00:00-05:00[America/New_York]'),
+    endTime: Temporal.ZonedDateTime.from('2025-03-10T00:00:00-04:00[America/New_York]')
 });
 // 23 hours 0.000 seconds
 ```

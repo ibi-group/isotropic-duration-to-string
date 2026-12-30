@@ -1,5 +1,19 @@
 # isotropic-duration-to-string Changelog
 
+## 0.4.3 - 2026-12-29
+
+### Changed
+
+- Fixed an example for daylight saving time in the README. It had the wrong date and threw an error.
+- The README has badges now, and its license link is fixed.
+- Recommends `node ^26.15.1` / `npm ^11.21.3`.
+
+### Internal
+
+- The `lint` script includes `package.json`.
+
+No runtime behavior changed in this release.
+
 ## 0.4.2 - 2026-08-23
 
 ### Changed
